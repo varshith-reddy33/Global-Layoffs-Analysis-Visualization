@@ -1,7 +1,7 @@
 The dataset contains global layoff records across various companies, including:
 
 Company name       
-Industry   
+Industry    
 Location      
 Total number of employees laid off          
 Percentage of workforce laid off             
