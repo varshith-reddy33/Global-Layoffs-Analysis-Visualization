@@ -1,6 +1,6 @@
 The dataset contains global layoff records across various companies, including:
 
-Company name
+Company name--
 Industry
 Location
 Total number of employees laid off
